@@ -304,17 +304,18 @@ span {
     font-size: 1.6rem;
     color: #6ddbd1;
     letter-spacing: 0.1rem;
-    font-weight: 250;
-    transition: 0.3s ease-in-out;
+    font-weight: 200;
+    transition: 0.4s ease-in-out;
     cursor: pointer;
     margin: 0 3px 0 0;
     
 }
 
 .btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 10px #96d2d1;
+    transform: scale(1);
+    transition: 0.5s ease-in-out;
     color: #86f5eb;
+    box-shadow: 0 0 8px #96d2d1;
 }
 
 
@@ -330,8 +331,8 @@ span {
     font-size: 1.6rem;
     color: #6ddbd1;
     letter-spacing: 0.25rem;
-    font-weight: 250;
-    transition: 0.3s ease-in-out;
+    font-weight: 200;
+    transition: 0.4s ease-in-out;
     cursor: pointer;
     margin: 3.5rem 0 0 0;
 }
@@ -340,7 +341,7 @@ span {
     transform:scaleX(1.25);
     transform: translateX(15px);
     color: #86f5eb;
-    box-shadow: 0 0 18px #96d2d1;
+    box-shadow: 0 0 8px #96d2d1;
 }
 
 /* Portfolio Button Classes End */
@@ -371,7 +372,6 @@ margin-left: 1.4rem;
   background-color: transparent;  /* Ensures transparency */
   border: 1px solid #24958c;
   box-shadow: 0 0 5px #24958c;   
-  
   font-weight: 100;   
   letter-spacing: .15rem;
   padding: .75rem 3rem;   
