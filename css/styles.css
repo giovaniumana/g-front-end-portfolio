@@ -575,6 +575,13 @@ transition: 0.6s ease-in-out;
     color: #79c5c3;
 }
 
+.work-info .figma-icon {
+    margin-left: 3rem;
+    filter: invert(93%) sepia(20%) saturate(320%) hue-rotate(178deg) brightness(92%) contrast(96%);
+   vertical-align: middle;
+}
+
+
 .work-info .git-icon {
     margin-left: 3rem;
     filter: invert(93%) sepia(20%) saturate(320%) hue-rotate(178deg) brightness(92%) contrast(96%);
