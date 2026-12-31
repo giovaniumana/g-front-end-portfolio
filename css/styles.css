@@ -512,7 +512,7 @@ height: auto; /* Overides any fixed height elsewhere in my css */
 min-height: 150px; /* Example height for your projects */
 width: 100%; 
 max-width: 600px;
-min-width: 382px;
+min-width: 368px;
 margin-bottom: 3rem; /* Spacing between your stacked projects */
 
 background: rgba(0, 0, 0, 0.33);
