@@ -415,9 +415,9 @@ width: 100%;
  display: flex;
  justify-content: center;
  flex-direction: row;
- align-items: center;
- height: 100vh;
- overflow: hidden;
+ align-items: flex-start;
+ height: auto;
+ overflow: visible;
  box-sizing: border-box;
 }
 
@@ -489,7 +489,7 @@ margin-bottom: 30px;
 height: 100%;
 display: flex;
 flex-direction: column;
-min-width: 482px;
+min-width: 382px;
 
 overflow-y: auto; /* Adds vertical scrollbar ONLY when projects overflow */
 
@@ -505,16 +505,23 @@ scroll-behavior: smooth;
 
 .work-box {
 display: flex;
-margin-bottom: 3rem; /* Spacing between your stacked projects */
+flex-direction: row;
+align-items: flex-start; /* Keeps thumbnail aligned to the top as the text grows */
+flex-shrink: 0; /* Stops work-right-column from squishing the card */
+height: auto; /* Overides any fixed height elsewhere in my css */
 min-height: 150px; /* Example height for your projects */
-max-width: 550px;
-min-width: 482px;
-gap: 0%;
+width: 100%; 
+max-width: 600px;
+min-width: 382px;
+margin-bottom: 3rem; /* Spacing between your stacked projects */
+
 background: rgba(0, 0, 0, 0.33);
 border-radius: 1rem;
 border: .2px solid #24958c;
 
+box-sizing: border-box; /* Keeps borders/padding inside the 550px linit */
 transition: 0.6s ease-in-out;
+
 }
 
 
@@ -530,11 +537,14 @@ transition: 0.6s ease-in-out;
     color: var(--main-color);
     display: flex;
     flex-direction: column;
+    justify-content: flex-start; /* Fixes invalid 'left' value */
+    align-items: flex-start;
     text-align: left;
-    height: auto;
-    justify-content: left;
-    align-items: baseline;
-    padding: 3rem 2rem 3rem 3rem;
+
+
+    /*
+    flex: 1; /* Allows text container to take up remaining space without overflowing */ 
+    padding: 2rem; /* Reduced from 3rem so my paragraph has wider breathing room. */
 }
 
 .work-info .work-thumb {
@@ -596,9 +606,10 @@ transition: 0.6s ease-in-out;
 .work-info p {
     font-size: 1.4rem;
     font-weight: 300;
-    max-height: 100px;
+
+    max-height: none; /* Removed the 100px lock so the card expands with the text */
     line-height: 1.5;
-    margin: auto;
+    margin: 0.8rem 0 1.4rem 0; /* Clean spacing above and below instead of margin: auto */
 }
 
 .project-tags {
